@@ -1,32 +1,9 @@
 ﻿{
-    "songs":  [
-                  {
-                      "artist":  "Koleksi YouTube",
-                      "title":  "bergema sampai selamanya - Nadhif Basalamah ｜｜ cover by ell kiaa",
-                      "size_mb":  3.12,
-                      "id":  "bergema sampai selamanya - Nadhif Basalamah ｜｜ cover by ell kiaa",
-                      "audio_url":  "lagu/bergema sampai selamanya - Nadhif Basalamah ｜｜ cover by ell kiaa.mp3"
-                  },
-                  {
-                      "artist":  "Koleksi YouTube",
-                      "title":  "DJ MASHUP OLD V2 X MELODY TANTE CULIK AKU DONG BY SAHRUL RMX FT R1QYNN RMX",
-                      "size_mb":  5.54,
-                      "id":  "DJ MASHUP OLD V2 X MELODY TANTE CULIK AKU DONG BY SAHRUL RMX FT R1QYNN RMX",
-                      "audio_url":  "lagu/DJ MASHUP OLD V2 X MELODY TANTE CULIK AKU DONG BY SAHRUL RMX FT R1QYNN RMX.mp3"
-                  },
-                  {
-                      "artist":  "Koleksi YouTube",
-                      "title":  "Jangan Paksa Rindu - Seventeen ｜｜ cover by ell kiaa",
-                      "size_mb":  3.76,
-                      "id":  "Jangan Paksa Rindu - Seventeen ｜｜ cover by ell kiaa",
-                      "audio_url":  "lagu/Jangan Paksa Rindu - Seventeen ｜｜ cover by ell kiaa.mp3"
-                  },
-                  {
-                      "artist":  "Koleksi YouTube",
-                      "title":  "Pretty Girl X Mashup Something Just Like This X Menimisu Gue Tau Style Tante V2 Kane Gk Viral Tiktok",
-                      "size_mb":  8.99,
-                      "id":  "Pretty Girl X Mashup Something Just Like This X Menimisu Gue Tau Style Tante V2 Kane Gk Viral Tiktok",
-                      "audio_url":  "lagu/Pretty Girl X Mashup Something Just Like This X Menimisu Gue Tau Style Tante V2 Kane Gk Viral Tiktok.mp3"
-                  }
-              ]
+    "songs":  {
+                  "artist":  "Koleksi YouTube",
+                  "title":  "perahu kertas - maudy ayunda ｜｜ cover by kiaa",
+                  "size_mb":  3.82,
+                  "id":  "perahu kertas - maudy ayunda ｜｜ cover by kiaa",
+                  "audio_url":  "lagu/perahu kertas - maudy ayunda ｜｜ cover by kiaa.mp3"
+              }
 }
